@@ -4,9 +4,9 @@
 
 **Lock folders, files and USB drives with a password. They stay locked on any Windows PC.**
 
-[![Latest release](https://img.shields.io/github/v/release/mohama-mohamad/F-Lock-releases?label=latest%20release&color=E3B04B)](https://github.com/mohama-mohamad/F-Lock-releases/releases/latest)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0C223E)](#requirements)
-[![Developer](https://img.shields.io/badge/developer-Mohamad%20Mohamad-00C8E6)](https://www.mmouhamad.com/)
+[![Latest release](images/badge-release.svg)](https://github.com/mohama-mohamad/F-Lock-releases/releases/latest)
+[![Platform](images/badge-platform.svg)](#requirements)
+[![Developer](images/badge-developer.svg)](https://www.mmouhamad.com/)
 
 ### [⬇ Download F-Lock for Windows](https://github.com/mohama-mohamad/F-Lock-releases/releases/latest/download/F-Lock-Setup.exe)
 
